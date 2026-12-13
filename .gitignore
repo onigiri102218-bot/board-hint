@@ -1,0 +1,20 @@
+/artifacts/
+/bin/
+/obj/
+/.vs/
+*.user
+*.suo
+*.pdb
+*.obj
+*.exe
+
+# Local runtime and downloaded engines/models
+/engine.ini
+/engine/
+/dist/
+/models/
+/release/
+
+# Generated handoff exports
+/board-hint-source.json
+/board-hint.bundle

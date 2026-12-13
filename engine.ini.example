@@ -1,0 +1,25 @@
+﻿# Copy this file to engine.ini next to 黑棋落点助手.exe and edit the paths.
+# Lines starting with # are ignored. Leave everything commented out to use the
+# built-in CPU search, or to let the program auto-detect engine\px0.exe,
+# engine\lc0.exe or engine\Pikafish.exe.
+
+# px0 / lc0 (Chinese-chess fork, GPU):
+# https://github.com/official-pikafish/px0
+# Build it with CUDA or with the ONNX-DML backend, download a network from
+# https://github.com/official-pikafish/pxzero-networks and set both paths.
+# path=C:\tools\px0\lc0.exe
+# args=--backend=onnx-dml --weights="C:\tools\px0\net.onnx"
+# think=5000
+# multipv=5
+
+# Pikafish (strong CPU engine):
+# https://github.com/official-pikafish/Pikafish
+# Keep pikafish.nnue next to the executable.
+# path=C:\tools\Pikafish\pikafish.exe
+# args=
+# think=5000
+# multipv=5
+
+# Go engine (KataGo CPU / Pachi). Auto-detected under engine\go when omitted.
+# goPath=engine\go\katago_cpu.exe
+# goThink=5
